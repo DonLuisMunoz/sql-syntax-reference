@@ -1,0 +1,1 @@
+CREATE TABLE table_name (1st_column_name data_type, 2nd_column_name data_type, etc.... )
